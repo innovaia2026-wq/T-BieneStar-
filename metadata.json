@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Tú BieneStar",
+  "description": "Una aplicación de bienestar universitario para diagnóstico preventivo, recomendaciones personalizadas de salud, nutrición y bienestar mental.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
